@@ -4,11 +4,9 @@ Pitch correction for the [1010music bento](https://1010music.com). Put it on a
 track as a Track FX and it pulls the voice onto the notes of a key and scale,
 from a gentle fix of notes that drift out of tune to the hard, robotic snap.
 
-> **Status: beta.** It passes all the SDK's desktop checks and corrects pitch
-> accurately in testing. How much processing power it uses on the device
-> hasn't been confirmed yet. If bento turns it off with "Turned off: too much
-> CPU", please open an issue with the average and peak CPU from the Plugins
-> screen's Developer tab.
+**Download:** get `AutoShift-1.1.0.zip` from the
+[latest release](https://github.com/lukeco11/bento-autoshift/releases/latest).
+It holds the card folder, ready to copy, so you don't need to build anything.
 
 ## What you need
 
@@ -18,9 +16,12 @@ from a gentle fix of notes that drift out of tune to the hard, robotic snap.
 
 ## Install
 
-1. Build `plugin.elf` (see [Building](#building) below).
+1. Download `AutoShift-1.1.0.zip` from the
+   [latest release](https://github.com/lukeco11/bento-autoshift/releases/latest)
+   and unzip it, or build `plugin.elf` yourself (see [Building](#building)).
 2. Copy the `autoshift` folder (holding `plugin.elf`) into the `Plugins` folder
    at the top of bento's microSD card, so you have `/Plugins/autoshift/plugin.elf`.
+   Don't replace the whole `Plugins` folder: it holds your other plugins.
 3. On bento, open the **Mixer**, select your track and tap **Track FX**. If the
    track already has an effect, tap **Change FX**. Pick **AutoShift** (it's in the
    "Other" category) and tap **Load**.
